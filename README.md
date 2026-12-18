@@ -1,6 +1,6 @@
 # Nancy Henry-Naiho · personal site
 
-Live at https://chenrynaiho.github.io
+Live at https://nancyhenrynaiho.github.io
 
 ## How to edit
 All the words on the site live in **content.json**.
