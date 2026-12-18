@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nancy Henry-Naiho</title>
-<meta name="claude:search" content="A personal website styled like a magazine issue for an economics student, founder and photographer. Visitors read a cover story, her experience, ventures, research and photography, and find ways to get in touch. Black and white editorial layout with a large serif masthead, a portrait cover, a pull quote and a red accent.">
+<meta name="claude:search" content="A personal website styled like a magazine issue for an economics student, founder and photographer. Visitors read her experience, ventures, research and photography, and find ways to get in touch. Colorful editorial layout on cream paper with a large serif masthead, a portrait cover, numbered sections in cobalt, tomato, blush and butter, and a pull quote.">
 <meta name="description" content="Nancy Henry-Naiho: economics and business analytics student at Lehigh, founder, and photographer building fair economic infrastructure for creative communities.">
 <meta property="og:title" content="Nancy Henry-Naiho">
 <meta property="og:description" content="Finance, ventures, research and photography.">
@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 
@@ -23,6 +23,7 @@
     <a href="#ventures">Ventures</a>
     <a href="#research">Research</a>
     <a href="#lens">The Lens</a>
+    <a href="#leadership">Leadership</a>
     <a href="#contact" class="pill">Contact</a>
   </nav>
 </header>
@@ -35,16 +36,17 @@
       <div class="cover-grid">
         <figure class="cover-photo"><img id="photo" alt=""></figure>
         <div class="cover-lines">
-          <p class="kicker" id="coverKicker"></p>
-          <h2 class="cover-title" id="coverLine"></h2>
-          <p class="dek" id="coverDek"></p>
+          <p class="kicker">In this issue</p>
+          <h2 class="cover-title" id="headline"></h2>
+          <p class="dek" id="intro"></p>
           <div class="facts" id="facts"></div>
           <div class="toc">
             <p class="kicker">Inside</p>
             <a href="#resume"><b>The Résumé</b><span>Finance and experience</span></a>
             <a href="#ventures"><b>The Ventures</b><span>What I'm building</span></a>
             <a href="#research"><b>The Research</b><span>Thesis, case study, writing</span></a>
-            <a href="#lens"><b>The Lens</b><span>Photography and leadership</span></a>
+            <a href="#lens"><b>The Lens</b><span>Photography</span></a>
+            <a href="#leadership"><b>On Campus</b><span>Leadership, awards, skills</span></a>
           </div>
           <div class="btns" id="heroBtns"></div>
         </div>
@@ -52,30 +54,22 @@
     </div>
   </section>
 
-  <!-- Intro feature -->
-  <section class="feature">
-    <div class="wrap feature-grid">
-      <p class="standfirst" id="headline"></p>
-      <p class="body intro" id="intro"></p>
-    </div>
-  </section>
-
   <section id="resume">
     <div class="wrap">
-      <header class="opener"><p class="kicker">The Résumé</p><h2>Experience</h2></header>
+      <header class="opener"><p class="kicker"><span class="no">No. 01</span> The Résumé</p><h2>Experience</h2></header>
       <ol class="rows" id="expList"></ol>
     </div>
   </section>
 
-  <section id="ventures" class="ink">
+  <section id="ventures" class="cobalt">
     <div class="wrap">
-      <header class="opener"><p class="kicker">The Ventures</p><h2>What I'm building</h2></header>
+      <header class="opener"><p class="kicker"><span class="no">No. 02</span> The Ventures</p><h2>What I'm building</h2></header>
       <div class="ventures" id="ventureList"></div>
       <p class="note" id="ventureNote"></p>
     </div>
   </section>
 
-  <section class="quote-band">
+  <section class="quote-band tomato">
     <div class="wrap">
       <blockquote><p id="pullQuote"></p><cite id="pullQuoteSource"></cite></blockquote>
     </div>
@@ -83,23 +77,36 @@
 
   <section id="research">
     <div class="wrap">
-      <header class="opener"><p class="kicker">The Research</p><h2>Research and writing</h2></header>
+      <header class="opener"><p class="kicker"><span class="no">No. 03</span> The Research</p><h2>Research and writing</h2></header>
       <div class="rows" id="researchList"></div>
     </div>
   </section>
 
   <section id="lens">
     <div class="wrap">
-      <header class="opener"><p class="kicker">The Lens</p><h2 id="creativeTitle"></h2></header>
+      <header class="opener"><p class="kicker"><span class="no">No. 04</span> The Lens</p><h2 id="creativeTitle"></h2></header>
       <div class="lens-grid">
         <div class="collage" id="creativeImgs"></div>
         <div class="lens-text">
           <p class="body" id="creativeText"></p>
           <ul class="ticks" id="creativeList"></ul>
           <a class="btn" id="creativeLink" target="_blank" rel="noopener"></a>
-          <div class="lead" id="leadList"></div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section id="leadership" class="blush">
+    <div class="wrap">
+      <header class="opener"><p class="kicker"><span class="no">No. 05</span> On Campus</p><h2>Leadership</h2></header>
+      <div class="lead" id="leadList"></div>
+    </div>
+  </section>
+
+  <section id="notes" class="butter">
+    <div class="wrap notes">
+      <div><p class="kicker">Honors</p><h2>Awards</h2><ul class="ticks" id="awards"></ul></div>
+      <div><p class="kicker">Toolkit</p><h2>Skills</h2><ul class="ticks" id="skills"></ul></div>
     </div>
   </section>
 </main>
@@ -114,6 +121,6 @@
   </div>
 </footer>
 
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>

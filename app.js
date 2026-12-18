@@ -8,9 +8,6 @@ fetch("content.json", { cache: "no-cache" }).then((r) => r.json()).then((S) => {
   $("name").textContent = S.name.replace(/-/g, "\u2011"); // keep "Henry-Naiho" together
   const set = (id, v) => { $(id).textContent = v || ""; $(id).hidden = !v; };
   set("issue", S.issue);
-  set("coverKicker", S.coverKicker);
-  set("coverLine", S.coverLine);
-  set("coverDek", S.coverDek);
   set("pullQuote", S.pullQuote);
   set("pullQuoteSource", S.pullQuoteSource);
   document.querySelector(".quote-band").hidden = !S.pullQuote;
@@ -30,7 +27,7 @@ fetch("content.json", { cache: "no-cache" }).then((r) => r.json()).then((S) => {
 
   $("expList").innerHTML = S.experience.map((x) => `<li class="row">
       <div><h3>${esc(x.org)}</h3>${[x.when, x.where].filter(Boolean).length ? `<div class="meta">${esc([x.when, x.where].filter(Boolean).join(" · "))}</div>` : ""}</div>
-      <div>${x.role ? `<p class="role">${esc(x.role)}</p>` : ""}${x.text ? `<p>${esc(x.text)}</p>` : ""}</div>
+      <div>${x.role ? `<p class="role">${esc(x.role)}</p>` : ""}${x.text ? `<p>${esc(x.text)}</p>` : ""}${(x.points || []).length ? `<ul class="pts">${x.points.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}</div>
     </li>`).join("");
 
   $("ventureList").innerHTML = S.ventures.map((v) => `<article class="venture">
@@ -51,7 +48,10 @@ fetch("content.json", { cache: "no-cache" }).then((r) => r.json()).then((S) => {
   $("creativeLink").href = C.url;
   $("creativeLink").textContent = "See the portfolio ↗";
   $("creativeImgs").innerHTML = C.images.map((i) => `<img src="${esc(i.src)}" alt="${esc(i.alt)}" loading="lazy">`).join("");
-  $("leadList").innerHTML = (S.leadership || []).map((l) => `<div>${esc(l.title)}${l.text ? `<span>${esc(l.text)}</span>` : ""}</div>`).join("");
+  $("leadList").innerHTML = (S.leadership || []).map((l) => `<article><h3>${esc(l.title)}</h3>${l.when ? `<div class="meta">${esc(l.when)}</div>` : ""}${l.text ? `<p>${esc(l.text)}</p>` : ""}</article>`).join("");
+  $("awards").innerHTML = (S.awards || []).map((a) => `<li>${esc(a)}</li>`).join("");
+  $("skills").innerHTML = (S.skills || []).map((a) => `<li>${esc(a)}</li>`).join("");
+  document.getElementById("notes").hidden = !(S.awards || []).length && !(S.skills || []).length;
 
   $("mail").textContent = S.email;
   $("mail").href = "mailto:" + S.email;

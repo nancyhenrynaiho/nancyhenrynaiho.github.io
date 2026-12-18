@@ -1,9 +1,6 @@
 {
   "name": "Nancy Henry-Naiho",
-  "issue": "Vol. 01 · Lehigh University, Class of 2027",
-  "coverKicker": "Cover story",
-  "coverLine": "My Double Life",
-  "coverDek": "Finance by day. Photography by night. And in between, building ventures that help creatives get paid fairly.",
+  "issue": "Lehigh University · Class of 2027",
   "headline": "Economics and business analytics student building fair economic infrastructure for creative communities.",
   "intro": "I'm a senior at Lehigh University studying Economics and Business Analytics with a minor in Environmental Studies. I work at the intersection of finance, media and the creative economy: valuing businesses by day, photographing culture by night, and building ventures that help creatives get paid fairly.",
   "photo": "images/nancy-headshot.jpg",
@@ -26,12 +23,12 @@
   "resume": "",
   "facts": [
     {
-      "value": "3.98",
+      "value": "3.97",
       "label": "GPA, Lehigh University"
     },
     {
-      "value": "Class of 2027",
-      "label": "Economics and Business Analytics"
+      "value": "Dean's List",
+      "label": "2023 to present"
     },
     {
       "value": "President",
@@ -41,31 +38,76 @@
   "experience": [
     {
       "org": "EY-Parthenon",
-      "role": "Business Valuation Intern",
-      "when": "Two summers",
+      "role": "Corporate Finance, Business Valuation Intern",
+      "when": "June to August 2026",
       "where": "New York, NY",
-      "text": "Business valuation (BVAL) practice."
+      "text": "",
+      "points": [
+        "Valued a company in a team case study and presented findings to partners and senior directors, applying income and market valuation approaches.",
+        "Built comparable company analyses in CapIQ to inform the selection of valuation multiples for active M&A deal work.",
+        "Built Excel financial models and analyzed financial statements to support valuation recommendations for Fortune 500 client reports."
+      ]
+    },
+    {
+      "org": "EY-Parthenon",
+      "role": "Strategy and Transactions Launch Intern",
+      "when": "June to August 2025",
+      "where": "New York, NY",
+      "text": "",
+      "points": [
+        "Rotated across the Quantitative Finance & Economics and Business Valuation teams, analyzing 1,700+ bond premium data points and building a one-page company overview used by directors."
+      ]
+    },
+    {
+      "org": "SentinelPrompt",
+      "role": "Business Analyst Research Assistant",
+      "when": "January to May 2026",
+      "where": "Bethlehem, PA",
+      "text": "",
+      "points": [
+        "Analyzed 500+ lines of code in Python to test 5 hypotheses, identifying patterns behind product concerns used in the final product.",
+        "Drove go-to-market strategy with client-ready pitch decks, demos and business insights from AI security research."
+      ]
+    },
+    {
+      "org": "Future Now Media & Entertainment Foundation",
+      "role": "Selected Future Leader",
+      "when": "June 2025 to May 2026",
+      "where": "New York, NY",
+      "text": "",
+      "points": [
+        "Selected into a competitive cohort of emerging media and entertainment leaders, with mentorship and workshops alongside executives across film, TV and digital media.",
+        "Behind-the-scenes studio tours at Netflix, Sony Pictures and Warner Bros."
+      ]
     },
     {
       "org": "Cambridge Associates",
-      "role": "",
-      "when": "",
-      "where": "",
-      "text": ""
+      "role": "CAMPP Program, Selected Participant",
+      "when": "May 2025",
+      "where": "Boston, MA",
+      "text": "",
+      "points": [
+        "Intensive private investment training covering portfolio construction across venture capital and sustainable/ESG asset classes.",
+        "Presented and defended a private investment portfolio recommendation for a case client in a team capstone."
+      ]
     },
     {
       "org": "Bloomberg Intelligence",
       "role": "Extern",
       "when": "",
       "where": "",
-      "text": ""
+      "text": "",
+      "points": []
     },
     {
-      "org": "ESG and sustainability research",
-      "role": "",
-      "when": "",
-      "where": "",
-      "text": ""
+      "org": "FTI Consulting",
+      "role": "IMPACT Program",
+      "when": "May 2025",
+      "where": "Virtual",
+      "text": "",
+      "points": [
+        "Selected for a two-day experience with firm-wide workshops, practice overviews and 1:1 networking."
+      ]
     }
   ],
   "ventures": [
@@ -83,8 +125,8 @@
     },
     {
       "name": "Crelet",
-      "tag": "Founder",
-      "text": "A campus freelance platform, built as a React MVP.",
+      "tag": "Founder & Developer, 2024 to 2025",
+      "text": "A social freelancing platform for students. Launched an MVP through web development, branding and customer research, with 21 customers on the waitlist after a public pitch.",
       "url": ""
     },
     {
@@ -94,7 +136,7 @@
       "url": ""
     }
   ],
-  "ventureNote": "People's Choice Award, Eureka pitch competition at Lehigh",
+  "ventureNote": "People's Choice Award for Entrepreneurial Start-up, 2024 · $2,500+ in pitch grants",
   "research": [
     {
       "title": "The Value of Art: How Artists Signal Talent in Uncertain Market Conditions",
@@ -117,12 +159,14 @@
   ],
   "creative": {
     "title": "In Frame by Nancy",
-    "text": "My photography and editorial brand: commercial, editorial and portrait work that uses color and composition to tell stories rooted in culture. Shot on a Sony a7III.",
+    "text": "My photography and editorial brand: portrait, editorial, commercial and event work that uses color and composition to tell stories rooted in culture. I've grown it to 50k+ social impressions and directed 50+ models end to end, from scheduling and location scouting to direction on set.",
     "url": "https://inframebynancy.com",
     "highlights": [
-      "Exhibited at MONAD Gallery, New York",
+      "Exhibiting artist, MONAD Gallery exhibition on womanhood, New York, March 2026",
+      "Exhibited in Lehigh's \"Healing Through the Arts\" gallery",
+      "Brand photography featured in LVEDC's award-winning annual publication",
+      "Media photographer, Fashionology Summit at The Glasshouse, June 2026",
       "Editorial for Creativeface Magazine's NYC issue",
-      "Media team coverage, Fashionology Summit",
       "Commercial shoot for Monique Leshman's collection launch"
     ],
     "images": [
@@ -151,9 +195,29 @@
   "leadership": [
     {
       "title": "President, Lehigh Economics Society",
-      "text": ""
+      "when": "2025 to 2026",
+      "text": "Won official Senate recognition for the club, moderated a professor policy debate for 200+ students, and co-organized the first NYC trek to the NY Federal Reserve and Barclays."
+    },
+    {
+      "title": "Career Assistant, Lehigh Center for Career & Professional Development",
+      "when": "2024 to 2025",
+      "text": "Guided 400+ students on career readiness and organized 100+ recruiter contacts to connect 220+ students with opportunities."
     }
   ],
   "pullQuote": "How the absence of credentialing in creative industries causes pay to track visibility instead of talent.",
-  "pullQuoteSource": "From my senior thesis"
+  "pullQuoteSource": "From my senior thesis",
+  "awards": [
+    "Dean's List, 2023 to present",
+    "People's Choice Award, entrepreneurship, 2024",
+    "Class of 1904 Award for Excellence",
+    "PHISIM Scholarship",
+    "Bloomberg Finance Fundamentals Certification"
+  ],
+  "skills": [
+    "Financial and valuation modeling",
+    "Excel, CapIQ, Bloomberg",
+    "Python, SQL, R, Tableau",
+    "Lightroom Classic, Photoshop",
+    "Sony and Canon, portrait to live events"
+  ]
 }
