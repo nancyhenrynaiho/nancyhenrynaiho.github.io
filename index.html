@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nancy Henry-Naiho</title>
-<meta name="claude:search" content="A personal website styled like a magazine issue for an economics student, founder and photographer. Visitors read her experience, ventures, research and photography, and find ways to get in touch. Colorful editorial layout on cream paper with a large serif masthead, a portrait cover, numbered sections in cobalt, tomato, blush and butter, and a pull quote.">
+<meta name="claude:search" content="A personal website styled like a magazine issue for an economics student, founder and photographer. Visitors read her experience, ventures, research and photography, and find ways to get in touch. Colorful editorial layout on cream paper with a large serif masthead, a portrait cover, numbered sections in cobalt, tomato, blush and butter, and a pull quote. A floating film dial swaps the whole page between five film stocks with a shutter animation, the cover photo has a camera viewfinder, a frame counter tracks scrolling, and the photo collage has lens buttons and a pull-focus hover.">
 <meta name="description" content="Nancy Henry-Naiho: economics and business analytics student at Lehigh, founder, and photographer building fair economic infrastructure for creative communities.">
 <meta property="og:title" content="Nancy Henry-Naiho">
 <meta property="og:description" content="Finance, ventures, research and photography.">
@@ -12,12 +12,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=5">
+<link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
 
 <header class="topbar">
-  <span id="issue"></span>
+  <div><span id="issue"></span><span class="frame" aria-live="polite"><i></i><span id="frameNo">Frame 01</span></span></div>
   <nav>
     <a href="#resume">Résumé</a>
     <a href="#ventures">Ventures</a>
@@ -34,7 +34,10 @@
     <div class="wrap">
       <h1 class="masthead" id="name"></h1>
       <div class="cover-grid">
-        <figure class="cover-photo"><img id="photo" alt=""></figure>
+        <figure class="cover-photo"><img id="photo" class="graded" alt="">
+          <div class="vf" aria-hidden="true"><b></b><b></b><b></b><b></b><div class="af"></div>
+            <div class="rd"><span id="vfFilm">Portra 400</span><span id="vfIso">ISO 400 · f/2.8 · 1/250</span></div></div>
+        </figure>
         <div class="cover-lines">
           <p class="kicker">In this issue</p>
           <h2 class="cover-title" id="headline"></h2>
@@ -87,6 +90,13 @@
   <section id="lens">
     <div class="wrap">
       <header class="opener"><p class="kicker"><span class="no">No. 04</span> The Lens</p><h2 id="creativeTitle"></h2></header>
+      <div class="lenses" role="group" aria-label="Choose a lens">
+        <span>Swap lenses</span>
+        <button class="lens" data-lens="1" aria-pressed="true">24mm</button>
+        <button class="lens" data-lens="1.18" aria-pressed="false">50mm</button>
+        <button class="lens" data-lens="1.42" aria-pressed="false">85mm</button>
+        <em class="hint">Hover a frame to pull focus</em>
+      </div>
       <div class="lens-grid">
         <div class="collage" id="creativeImgs"></div>
         <div class="lens-text">
@@ -123,6 +133,17 @@
   </div>
 </footer>
 
-<script src="app.js?v=4"></script>
+<div class="camera">
+  <div class="rolls" id="rolls" hidden role="group" aria-label="Film stock">
+    <p>Load a film</p>
+  </div>
+  <button class="cam-btn" id="camBtn" aria-expanded="false" aria-controls="rolls">
+    <i class="dial" aria-hidden="true"></i>
+    <span><small>Film loaded</small><b id="camFilm">Portra 400</b></span>
+  </button>
+</div>
+<div class="shutter" id="shutter" aria-hidden="true"></div>
+<script src="app.js?v=5"></script>
+<script src="camera.js?v=1"></script>
 </body>
 </html>
