@@ -1,0 +1,145 @@
+{
+  "name": "Nancy Henry-Naiho",
+  "headline": "Economics and business analytics student building fair economic infrastructure for creative communities.",
+  "intro": "I'm a senior at Lehigh University studying Economics and Business Analytics with a minor in Environmental Studies. I work at the intersection of finance, media and the creative economy: valuing businesses by day, photographing culture by night, and building ventures that help creatives get paid fairly.",
+  "photo": "images/nancy-portrait.jpg",
+  "photoAlt": "Nancy at her MONAD Gallery exhibition",
+  "email": "nancyhenrynaiho@gmail.com",
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/nancyhenryn/"
+    },
+    {
+      "label": "In Frame by Nancy",
+      "url": "https://inframebynancy.com"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/inframebynancy/"
+    }
+  ],
+  "resume": "",
+  "facts": [
+    {
+      "value": "3.98",
+      "label": "GPA, Lehigh University"
+    },
+    {
+      "value": "Class of 2027",
+      "label": "Economics and Business Analytics"
+    },
+    {
+      "value": "President",
+      "label": "Lehigh Economics Society"
+    }
+  ],
+  "experience": [
+    {
+      "org": "EY-Parthenon",
+      "role": "Business Valuation Intern",
+      "when": "Two summers",
+      "where": "New York, NY",
+      "text": "Business valuation (BVAL) practice."
+    },
+    {
+      "org": "Cambridge Associates",
+      "role": "",
+      "when": "",
+      "where": "",
+      "text": ""
+    },
+    {
+      "org": "Bloomberg Intelligence",
+      "role": "Extern",
+      "when": "",
+      "where": "",
+      "text": ""
+    },
+    {
+      "org": "ESG and sustainability research",
+      "role": "",
+      "when": "",
+      "where": "",
+      "text": ""
+    }
+  ],
+  "ventures": [
+    {
+      "name": "In Frame Advisory",
+      "tag": "Founder",
+      "text": "Building infrastructure for diaspora and underrepresented creative economies, so creatives can pursue their passions in a way that is sustainable, financially and personally.",
+      "url": ""
+    },
+    {
+      "name": "Selvage",
+      "tag": "Founder",
+      "text": "A circular marketplace for deadstock fabric. Pitched at the FemaleFounded conference competition.",
+      "url": ""
+    },
+    {
+      "name": "Crelet",
+      "tag": "Founder",
+      "text": "A campus freelance platform, built as a React MVP.",
+      "url": ""
+    },
+    {
+      "name": "Vintage Village Shop",
+      "tag": "First business, age 15",
+      "text": "A jewelry business made from repurposed materials.",
+      "url": ""
+    }
+  ],
+  "ventureNote": "People's Choice Award, Eureka pitch competition at Lehigh",
+  "research": [
+    {
+      "title": "The Value of Art: How Artists Signal Talent in Uncertain Market Conditions",
+      "type": "Senior thesis",
+      "text": "A game-theory model of how creatives signal skill when there is no credentialing, and why pay often tracks visibility instead of talent.",
+      "url": ""
+    },
+    {
+      "title": "AI in Hollywood",
+      "type": "Business case study, Ivey Publishing",
+      "text": "Co-authored with Professor Rivera.",
+      "url": ""
+    },
+    {
+      "title": "Chi's Corner",
+      "type": "Substack",
+      "text": "",
+      "url": ""
+    }
+  ],
+  "creative": {
+    "title": "In Frame by Nancy",
+    "text": "My photography and editorial brand: commercial, editorial and portrait work that uses color and composition to tell stories rooted in culture. Shot on a Sony a7III.",
+    "url": "https://inframebynancy.com",
+    "highlights": [
+      "Exhibited at MONAD Gallery, New York",
+      "Editorial for Creativeface Magazine's NYC issue",
+      "Media team coverage, Fashionology Summit",
+      "Commercial shoot for Monique Leshman's collection launch"
+    ],
+    "images": [
+      {
+        "src": "images/world-cup-trio.jpg",
+        "alt": "World Cup concept shoot"
+      },
+      {
+        "src": "images/sunflower-portrait.jpg",
+        "alt": "Sunflower portrait"
+      },
+      {
+        "src": "images/topicals-beauty.jpg",
+        "alt": "Topicals beauty shoot"
+      }
+    ]
+  },
+  "leadership": [
+    {
+      "title": "President, Lehigh Economics Society",
+      "text": ""
+    }
+  ]
+}

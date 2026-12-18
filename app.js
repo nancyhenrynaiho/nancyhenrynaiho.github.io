@@ -1,0 +1,62 @@
+/* Builds the page from content.json. Edit content.json, not this file.
+   Empty fields ("") are simply hidden on the page. */
+fetch("content.json", { cache: "no-cache" }).then((r) => r.json()).then((S) => {
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const link = (url, text) => url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)} ↗</a>` : "";
+
+  $("name").textContent = S.name.replace(/-/g, "\u2011"); // keep "Henry-Naiho" together
+  $("navName").textContent = S.name;
+  $("headline").textContent = S.headline;
+  $("intro").textContent = S.intro;
+  $("photo").src = S.photo;
+  $("photo").alt = S.photoAlt || S.name;
+
+  const btns = [`<a class="btn" href="mailto:${esc(S.email)}">Email me</a>`];
+  const li = S.links.find((l) => /linkedin/i.test(l.url));
+  if (li) btns.push(`<a class="btn ghost" href="${esc(li.url)}" target="_blank" rel="noopener">LinkedIn</a>`);
+  if (S.resume) btns.push(`<a class="btn ghost" href="${esc(S.resume)}" target="_blank" rel="noopener">Résumé</a>`);
+  $("heroBtns").innerHTML = btns.join("");
+
+  $("facts").innerHTML = (S.facts || []).map((f) => `<div><b>${esc(f.value)}</b><span>${esc(f.label)}</span></div>`).join("");
+
+  $("expList").innerHTML = S.experience.map((x) => `<li class="row">
+      <div><h3>${esc(x.org)}</h3>${[x.when, x.where].filter(Boolean).length ? `<div class="meta">${esc([x.when, x.where].filter(Boolean).join(" · "))}</div>` : ""}</div>
+      <div>${x.role ? `<p class="role">${esc(x.role)}</p>` : ""}${x.text ? `<p>${esc(x.text)}</p>` : ""}</div>
+    </li>`).join("");
+
+  $("ventureList").innerHTML = S.ventures.map((v) => `<article class="card">
+      <span class="tag">${esc(v.tag)}</span><h3>${esc(v.name)}</h3><p>${esc(v.text)}</p>${link(v.url, "Visit")}
+    </article>`).join("");
+  $("ventureNote").textContent = S.ventureNote || "";
+  $("ventureNote").hidden = !S.ventureNote;
+
+  $("researchList").innerHTML = S.research.map((r) => `<div class="row">
+      <div><h3>${esc(r.title)}</h3><div class="meta">${esc(r.type)}</div></div>
+      <div>${r.text ? `<p>${esc(r.text)}</p>` : ""}${link(r.url, "Read")}</div>
+    </div>`).join("");
+
+  const C = S.creative;
+  $("creativeTitle").textContent = C.title;
+  $("creativeText").textContent = C.text;
+  $("creativeList").innerHTML = C.highlights.map((h) => `<li>${esc(h)}</li>`).join("");
+  $("creativeLink").href = C.url;
+  $("creativeLink").textContent = "See the portfolio ↗";
+  $("creativeImgs").innerHTML = C.images.map((i) => `<img src="${esc(i.src)}" alt="${esc(i.alt)}" loading="lazy">`).join("");
+  $("leadList").innerHTML = (S.leadership || []).map((l) => `<div>${esc(l.title)}${l.text ? `<span>${esc(l.text)}</span>` : ""}</div>`).join("");
+
+  $("mail").textContent = S.email;
+  $("mail").href = "mailto:" + S.email;
+  $("links").innerHTML = S.links.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join("");
+  $("yr").textContent = new Date().getFullYear();
+});
+
+/* Menu links scroll without adding #section to the address */
+document.addEventListener("click", (e) => {
+  const a = e.target.closest('a[href^="#"]');
+  if (!a) return;
+  const t = document.getElementById(a.getAttribute("href").slice(1));
+  if (!t) return;
+  e.preventDefault();
+  t.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+});

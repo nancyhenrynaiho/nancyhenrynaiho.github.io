@@ -1,0 +1,96 @@
+/* Nancy Henry-Naiho · colors and type at the top */
+:root {
+  color-scheme: light;
+  --ink: #101418;
+  --slate: #4a5560;
+  --line: #e3e6ea;
+  --tint: #f5f6f7;
+  --paper: #ffffff;
+  --accent: #ffd84a;
+  --font: "Manrope", system-ui, sans-serif;
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 var(--font); overflow-x: clip; }
+a { color: inherit; }
+h1, h2, h3 { line-height: 1.08; margin: 0 0 .5em; letter-spacing: -.02em; }
+h2 { font-size: clamp(30px, 4.2vw, 44px); font-weight: 800; margin-bottom: 28px; }
+h3 { font-size: 20px; font-weight: 700; }
+img { display: block; max-width: 100%; }
+.wrap { max-width: 1160px; margin: 0 auto; padding: 0 clamp(18px, 4vw, 40px); }
+section { padding: clamp(56px, 8vw, 96px) 0; }
+.tint { background: var(--tint); }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Nav */
+.nav { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px clamp(18px, 4vw, 40px); background: rgba(255, 255, 255, .94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.logo { font-weight: 800; text-decoration: none; white-space: nowrap; }
+.nav nav { display: flex; gap: clamp(12px, 2.4vw, 28px); align-items: center; font-size: 15px; font-weight: 600; }
+.nav nav a { text-decoration: none; color: var(--slate); }
+.nav nav a:hover { color: var(--ink); }
+.nav .pill { color: var(--ink); background: var(--accent); padding: 8px 16px; border-radius: 99px; }
+@media (max-width: 760px) { .nav nav a:not(.pill) { display: none; } }
+
+/* Hero */
+.hero { padding-top: clamp(40px, 6vw, 80px); }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
+.eyebrow { font-size: 15px; font-weight: 600; color: var(--slate); margin: 0 0 14px; }
+.hero h1 { font-size: clamp(36px, 6vw, 68px); text-wrap: balance; font-weight: 800; letter-spacing: -.03em; }
+.headline { font-size: clamp(20px, 2.4vw, 26px); font-weight: 600; line-height: 1.35; margin: 0 0 18px; max-width: 26em; }
+.headline mark { background: linear-gradient(transparent 55%, var(--accent) 55%); color: inherit; }
+.intro { color: var(--slate); max-width: 36em; margin: 0 0 28px; }
+.btns { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn { display: inline-flex; align-items: center; min-height: 46px; padding: 0 22px; border-radius: 99px; background: var(--ink); color: #fff; font-weight: 700; font-size: 15px; text-decoration: none; }
+.btn.ghost { background: transparent; color: var(--ink); border: 1.5px solid var(--ink); }
+.btn:hover { opacity: .88; }
+.portrait { margin: 0; }
+.portrait img { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 14px; }
+@media (max-width: 760px) { .hero-grid { grid-template-columns: 1fr; } .portrait { max-width: 360px; order: -1; } }
+
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-top: clamp(40px, 6vw, 64px); border-top: 1px solid var(--line); }
+.facts div { padding: 22px 20px 0 0; }
+.facts b { display: block; font-size: clamp(26px, 3vw, 34px); font-weight: 800; letter-spacing: -.02em; }
+.facts span { display: block; color: var(--slate); font-size: 15px; }
+.facts div:first-child b { background: var(--accent); display: inline-block; padding: 0 8px; margin-left: -8px; }
+
+/* Experience + research rows */
+.rows { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 8px 32px; padding: 24px 0; border-bottom: 1px solid var(--line); }
+.row h3 { margin: 0; }
+.row .meta { color: var(--slate); font-size: 15px; margin-top: 4px; }
+.row p { margin: 0; }
+.row .role { font-weight: 600; }
+.row a { font-weight: 600; font-size: 15px; }
+@media (max-width: 700px) { .row { grid-template-columns: 1fr; } }
+
+/* Ventures */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 8px; }
+.card .tag { font-size: 14px; font-weight: 600; color: var(--slate); }
+.card p { margin: 0; color: var(--slate); }
+.card a { margin-top: auto; padding-top: 8px; font-weight: 700; font-size: 15px; }
+.note { margin: 24px 0 0; font-weight: 600; }
+.note::before { content: "★ "; }
+
+/* Creative */
+.creative-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
+.creative-grid p { color: var(--slate); }
+.ticks { list-style: none; padding: 0; margin: 0 0 26px; }
+.ticks li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+.lead { margin-top: 32px; }
+.lead div { padding: 14px 0; border-top: 1px solid var(--line); font-weight: 700; }
+.lead div span { display: block; font-weight: 400; color: var(--slate); }
+.strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.strip img { width: 100%; aspect-ratio: 3/4; object-fit: cover; border-radius: 10px; }
+.strip img:nth-child(2) { transform: translateY(28px); }
+@media (max-width: 860px) { .creative-grid { grid-template-columns: 1fr; } }
+
+/* Contact */
+footer { background: var(--ink); color: #fff; padding: clamp(56px, 8vw, 96px) 0 28px; }
+footer h2 { color: #fff; }
+.mail { display: inline-block; font-size: clamp(22px, 3.4vw, 38px); font-weight: 800; text-decoration-color: var(--accent); text-underline-offset: 8px; overflow-wrap: anywhere; }
+.links { display: flex; flex-wrap: wrap; gap: 10px; margin: 28px 0 48px; }
+.links a { min-height: 44px; display: inline-flex; align-items: center; padding: 0 18px; border: 1.5px solid rgba(255, 255, 255, .4); border-radius: 99px; text-decoration: none; font-weight: 600; font-size: 15px; }
+.links a:hover { border-color: var(--accent); }
+.small { color: rgba(255, 255, 255, .6); font-size: 14px; margin: 0; }

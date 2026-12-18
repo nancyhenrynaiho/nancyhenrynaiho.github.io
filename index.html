@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nancy Henry-Naiho</title>
+<meta name="claude:search" content="A personal website for an economics and business analytics student, founder and photographer. Visitors read about her finance experience, ventures, research and writing, and photography, and find ways to get in touch. Clean white layout with dark ink type, a portrait, and a single warm yellow accent.">
+<meta name="description" content="Nancy Henry-Naiho: economics and business analytics student at Lehigh, founder, and photographer building fair economic infrastructure for creative communities.">
+<meta property="og:title" content="Nancy Henry-Naiho">
+<meta property="og:description" content="Finance, ventures, research and photography.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top" id="navName">Nancy Henry-Naiho</a>
+  <nav>
+    <a href="#experience">Experience</a>
+    <a href="#ventures">Ventures</a>
+    <a href="#research">Research</a>
+    <a href="#creative">Creative</a>
+    <a href="#contact" class="pill">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Lehigh University · Class of 2027</p>
+        <h1 id="name"></h1>
+        <p class="headline" id="headline"></p>
+        <p class="intro" id="intro"></p>
+        <div class="btns" id="heroBtns"></div>
+      </div>
+      <figure class="portrait"><img id="photo" alt=""></figure>
+    </div>
+    <div class="wrap facts" id="facts"></div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <ol class="rows" id="expList"></ol>
+    </div>
+  </section>
+
+  <section id="ventures" class="tint">
+    <div class="wrap">
+      <h2>Ventures</h2>
+      <div class="cards" id="ventureList"></div>
+      <p class="note" id="ventureNote"></p>
+    </div>
+  </section>
+
+  <section id="research">
+    <div class="wrap">
+      <h2>Research and writing</h2>
+      <div class="rows" id="researchList"></div>
+    </div>
+  </section>
+
+  <section id="creative" class="tint">
+    <div class="wrap creative-grid">
+      <div>
+        <h2>Photography and leadership</h2>
+        <h3 id="creativeTitle"></h3>
+        <p id="creativeText"></p>
+        <ul class="ticks" id="creativeList"></ul>
+        <a class="btn" id="creativeLink" target="_blank" rel="noopener"></a>
+        <div class="lead" id="leadList"></div>
+      </div>
+      <div class="strip" id="creativeImgs"></div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Let's connect</h2>
+    <a class="mail" id="mail"></a>
+    <div class="links" id="links"></div>
+    <p class="small">© <span id="yr"></span> Nancy Henry-Naiho</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
