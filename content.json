@@ -126,14 +126,16 @@
     {
       "name": "Crelet",
       "tag": "Founder & Developer, 2024 to 2025",
-      "text": "A social freelancing platform for students. Launched an MVP through web development, branding and customer research, with 21 customers on the waitlist after a public pitch.",
-      "url": ""
+      "text": "An entrepreneurial project: a social freelancing platform for students. Launched an MVP through web development, branding and customer research, with 21 customers on the waitlist after a public pitch.",
+      "url": "",
+      "past": true
     },
     {
       "name": "Vintage Village Shop",
-      "tag": "First business, age 15",
+      "tag": "My first business, age 15",
       "text": "A jewelry business made from repurposed materials.",
-      "url": ""
+      "url": "",
+      "past": true
     }
   ],
   "ventureNote": "People's Choice Award for Entrepreneurial Start-up, 2024 · $2,500+ in pitch grants",
@@ -153,8 +155,8 @@
     {
       "title": "Chi's Corner",
       "type": "Substack",
-      "text": "",
-      "url": ""
+      "text": "Thoughts on creativity, curiosity, and making things that feel like you.",
+      "url": "https://chiscorner.substack.com/"
     }
   ],
   "creative": {

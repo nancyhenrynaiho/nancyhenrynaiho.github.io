@@ -30,9 +30,13 @@ fetch("content.json", { cache: "no-cache" }).then((r) => r.json()).then((S) => {
       <div>${x.role ? `<p class="role">${esc(x.role)}</p>` : ""}${x.text ? `<p>${esc(x.text)}</p>` : ""}${(x.points || []).length ? `<ul class="pts">${x.points.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}</div>
     </li>`).join("");
 
-  $("ventureList").innerHTML = S.ventures.map((v) => `<article class="venture">
+  const vCard = (v) => `<article class="venture">
       <span class="tag">${esc(v.tag)}</span><h3>${esc(v.name)}</h3><p>${esc(v.text)}</p>${link(v.url, "Visit")}
-    </article>`).join("");
+    </article>`;
+  $("ventureList").innerHTML = S.ventures.filter((v) => !v.past).map(vCard).join("");
+  const past = S.ventures.filter((v) => v.past);
+  $("pastList").innerHTML = past.map(vCard).join("");
+  $("pastList").hidden = document.querySelector(".past-k").hidden = !past.length;
   $("ventureNote").textContent = S.ventureNote || "";
   $("ventureNote").hidden = !S.ventureNote;
 
