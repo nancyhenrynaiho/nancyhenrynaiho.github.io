@@ -51,7 +51,7 @@ fetch("content.json", { cache: "no-cache" }).then((r) => r.json()).then((S) => {
   $("creativeList").innerHTML = C.highlights.map((h) => `<li>${esc(h)}</li>`).join("");
   $("creativeLink").href = C.url;
   $("creativeLink").textContent = "See the portfolio ↗";
-  $("creativeImgs").innerHTML = C.images.map((i) => `<figure class="shot"><img class="graded" src="${esc(i.src)}" alt="${esc(i.alt)}" loading="lazy"></figure>`).join("");
+  $("creativeImgs").innerHTML = C.images.map((i) => `<img src="${esc(i.src)}" alt="${esc(i.alt)}" loading="lazy">`).join("");
   $("leadList").innerHTML = (S.leadership || []).map((l) => `<article><h3>${esc(l.title)}</h3>${l.when ? `<div class="meta">${esc(l.when)}</div>` : ""}${l.text ? `<p>${esc(l.text)}</p>` : ""}</article>`).join("");
   $("awards").innerHTML = (S.awards || []).map((a) => `<li>${esc(a)}</li>`).join("");
   $("skills").innerHTML = (S.skills || []).map((a) => `<li>${esc(a)}</li>`).join("");
