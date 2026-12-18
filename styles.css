@@ -141,7 +141,7 @@ cite { font-style: normal; font-weight: 700; font-size: 15px; color: var(--grey)
 .ticks li { padding: 10px 0; border-bottom: 1px solid var(--rule); font-weight: 600; font-size: 16px; }
 .blush { background: var(--blush); }
 .butter { background: var(--butter); }
-.lead { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px clamp(24px, 4vw, 56px); margin-top: 24px; }
+.lead { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px clamp(24px, 4vw, 56px); margin-top: 24px; }
 .lead article { padding-top: 4px; }
 .lead h3 { font-size: clamp(26px, 2.6vw, 34px); line-height: 1.08; }
 .lead .meta { color: #6b4a44; font-size: 14px; margin: 8px 0; font-weight: 600; }
@@ -151,6 +151,7 @@ cite { font-style: normal; font-weight: 700; font-size: 15px; color: var(--grey)
 .notes .kicker { color: var(--ink); }
 .notes .ticks { border-top: 0; margin: 0; }
 .notes .ticks li { border-color: rgba(22,20,18,.25); }
+@media (max-width: 980px) { .lead { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 760px) { .lead, .notes { grid-template-columns: 1fr; } }
 @media (max-width: 860px) { .lens-grid { grid-template-columns: 1fr; } }
 
