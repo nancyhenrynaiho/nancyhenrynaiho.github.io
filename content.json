@@ -140,7 +140,9 @@
       "tag": "My first business, age 15",
       "text": "A jewelry business made from repurposed materials.",
       "url": "",
-      "past": true
+      "past": true,
+      "image": "images/vintage-village.jpg",
+      "imageAlt": "Beaded necklaces and charm earrings from Vintage Village Shop"
     }
   ],
   "ventureNote": "People's Choice Award for Entrepreneurial Start-up, 2024 · $2,500+ in pitch grants",
