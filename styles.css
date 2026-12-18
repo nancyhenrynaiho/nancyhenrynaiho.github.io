@@ -104,6 +104,11 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 .venture { padding: 26px 22px 26px 0; display: flex; flex-direction: column; gap: 10px; }
 .venture + .venture { padding-left: 22px; border-left: 1px solid color-mix(in srgb, currentColor 30%, transparent); }
 .venture .tag { font-size: 13px; font-weight: 700; color: var(--hi); }
+.v-body { display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.venture.has-img { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.v-img { width: 100%; aspect-ratio: 4/5; object-fit: cover; }
+@media (max-width: 560px) { .venture.has-img { grid-template-columns: 1fr; } .v-img { max-width: 320px; } }
+.venture .badge { display: inline-block; align-self: flex-start; background: var(--hi); color: var(--cobalt); font-weight: 800; font-size: 15px; letter-spacing: .02em; padding: 6px 12px; border-radius: 4px; transform: rotate(-1.5deg); opacity: 1; }
 .venture h3 { font-size: clamp(30px, 3vw, 40px); }
 .venture p { margin: 0; opacity: .85; font-size: 16px; }
 .venture a { margin-top: auto; font-weight: 700; font-size: 15px; }

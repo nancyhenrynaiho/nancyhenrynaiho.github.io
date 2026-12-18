@@ -123,7 +123,10 @@
       "name": "Selvage",
       "tag": "Founder",
       "text": "A circular marketplace for deadstock fabric. Pitched at the FemaleFounded conference competition.",
-      "url": ""
+      "url": "",
+      "badge": "Pitched at Princeton University",
+      "image": "images/selvage-pitch.jpg",
+      "imageAlt": "Nancy at the Selvage pitch table"
     },
     {
       "name": "Crelet",

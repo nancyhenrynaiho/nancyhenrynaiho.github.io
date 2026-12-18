@@ -30,8 +30,8 @@ fetch("content.json", { cache: "no-cache" }).then((r) => r.json()).then((S) => {
       <div>${x.role ? `<p class="role">${esc(x.role)}</p>` : ""}${x.text ? `<p>${esc(x.text)}</p>` : ""}${(x.points || []).length ? `<ul class="pts">${x.points.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}</div>
     </li>`).join("");
 
-  const vCard = (v) => `<article class="venture">
-      <span class="tag">${esc(v.tag)}</span><h3>${esc(v.name)}</h3><p>${esc(v.text)}</p>${link(v.url, "Visit")}
+  const vCard = (v) => `<article class="venture${v.image ? " has-img" : ""}">
+      ${v.image ? `<img class="v-img" src="${esc(v.image)}" alt="${esc(v.imageAlt || v.name)}" loading="lazy">` : ""}<div class="v-body"><span class="tag">${esc(v.tag)}</span><h3>${esc(v.name)}</h3>${v.badge ? `<p class="badge">${esc(v.badge)}</p>` : ""}<p>${esc(v.text)}</p>${link(v.url, "Visit")}</div>
     </article>`;
   $("ventureList").innerHTML = S.ventures.filter((v) => !v.past).map(vCard).join("");
   const past = S.ventures.filter((v) => v.past);
