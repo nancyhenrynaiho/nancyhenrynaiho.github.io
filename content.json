@@ -1,5 +1,9 @@
 {
   "name": "Nancy Henry-Naiho",
+  "issue": "Vol. 01 · Lehigh University, Class of 2027",
+  "coverKicker": "Cover story",
+  "coverLine": "My Double Life",
+  "coverDek": "Finance by day. Photography by night. And in between, building ventures that help creatives get paid fairly.",
   "headline": "Economics and business analytics student building fair economic infrastructure for creative communities.",
   "intro": "I'm a senior at Lehigh University studying Economics and Business Analytics with a minor in Environmental Studies. I work at the intersection of finance, media and the creative economy: valuing businesses by day, photographing culture by night, and building ventures that help creatives get paid fairly.",
   "photo": "images/nancy-portrait.jpg",
@@ -123,16 +127,24 @@
     ],
     "images": [
       {
-        "src": "images/world-cup-trio.jpg",
-        "alt": "World Cup concept shoot"
+        "src": "images/portugal-blue-wall.jpg",
+        "alt": "Portugal jersey editorial against a blue and yellow wall"
       },
       {
         "src": "images/sunflower-portrait.jpg",
         "alt": "Sunflower portrait"
       },
       {
+        "src": "images/world-cup-trio.jpg",
+        "alt": "World Cup concept shoot"
+      },
+      {
         "src": "images/topicals-beauty.jpg",
         "alt": "Topicals beauty shoot"
+      },
+      {
+        "src": "images/showroom-champagne.jpg",
+        "alt": "Showroom event portrait"
       }
     ]
   },
@@ -141,5 +153,7 @@
       "title": "President, Lehigh Economics Society",
       "text": ""
     }
-  ]
+  ],
+  "pullQuote": "How the absence of credentialing in creative industries causes pay to track visibility instead of talent.",
+  "pullQuoteSource": "From my senior thesis"
 }

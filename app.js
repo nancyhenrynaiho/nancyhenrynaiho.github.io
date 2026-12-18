@@ -6,7 +6,15 @@ fetch("content.json", { cache: "no-cache" }).then((r) => r.json()).then((S) => {
   const link = (url, text) => url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)} ↗</a>` : "";
 
   $("name").textContent = S.name.replace(/-/g, "\u2011"); // keep "Henry-Naiho" together
-  $("navName").textContent = S.name;
+  const set = (id, v) => { $(id).textContent = v || ""; $(id).hidden = !v; };
+  set("issue", S.issue);
+  set("coverKicker", S.coverKicker);
+  set("coverLine", S.coverLine);
+  set("coverDek", S.coverDek);
+  set("pullQuote", S.pullQuote);
+  set("pullQuoteSource", S.pullQuoteSource);
+  document.querySelector(".quote-band").hidden = !S.pullQuote;
+  $("footName").textContent = S.name;
   $("headline").textContent = S.headline;
   $("intro").textContent = S.intro;
   $("photo").src = S.photo;
@@ -25,7 +33,7 @@ fetch("content.json", { cache: "no-cache" }).then((r) => r.json()).then((S) => {
       <div>${x.role ? `<p class="role">${esc(x.role)}</p>` : ""}${x.text ? `<p>${esc(x.text)}</p>` : ""}</div>
     </li>`).join("");
 
-  $("ventureList").innerHTML = S.ventures.map((v) => `<article class="card">
+  $("ventureList").innerHTML = S.ventures.map((v) => `<article class="venture">
       <span class="tag">${esc(v.tag)}</span><h3>${esc(v.name)}</h3><p>${esc(v.text)}</p>${link(v.url, "Visit")}
     </article>`).join("");
   $("ventureNote").textContent = S.ventureNote || "";

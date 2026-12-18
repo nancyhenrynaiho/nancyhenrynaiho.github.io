@@ -4,86 +4,113 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nancy Henry-Naiho</title>
-<meta name="claude:search" content="A personal website for an economics and business analytics student, founder and photographer. Visitors read about her finance experience, ventures, research and writing, and photography, and find ways to get in touch. Clean white layout with dark ink type, a portrait, and a single warm yellow accent.">
+<meta name="claude:search" content="A personal website styled like a magazine issue for an economics student, founder and photographer. Visitors read a cover story, her experience, ventures, research and photography, and find ways to get in touch. Black and white editorial layout with a large serif masthead, a portrait cover, a pull quote and a red accent.">
 <meta name="description" content="Nancy Henry-Naiho: economics and business analytics student at Lehigh, founder, and photographer building fair economic infrastructure for creative communities.">
 <meta property="og:title" content="Nancy Henry-Naiho">
 <meta property="og:description" content="Finance, ventures, research and photography.">
+<meta property="og:image" content="images/nancy-portrait.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<header class="nav" id="nav">
-  <a class="logo" href="#top" id="navName">Nancy Henry-Naiho</a>
+<header class="topbar">
+  <span id="issue"></span>
   <nav>
-    <a href="#experience">Experience</a>
+    <a href="#resume">Résumé</a>
     <a href="#ventures">Ventures</a>
     <a href="#research">Research</a>
-    <a href="#creative">Creative</a>
+    <a href="#lens">The Lens</a>
     <a href="#contact" class="pill">Contact</a>
   </nav>
 </header>
 
 <main>
-  <section class="hero" id="top">
-    <div class="wrap hero-grid">
-      <div>
-        <p class="eyebrow">Lehigh University · Class of 2027</p>
-        <h1 id="name"></h1>
-        <p class="headline" id="headline"></p>
-        <p class="intro" id="intro"></p>
-        <div class="btns" id="heroBtns"></div>
+  <!-- Masthead + cover -->
+  <section class="cover" id="top">
+    <div class="wrap">
+      <h1 class="masthead" id="name"></h1>
+      <div class="cover-grid">
+        <figure class="cover-photo"><img id="photo" alt=""></figure>
+        <div class="cover-lines">
+          <p class="kicker" id="coverKicker"></p>
+          <h2 class="cover-title" id="coverLine"></h2>
+          <p class="dek" id="coverDek"></p>
+          <div class="facts" id="facts"></div>
+          <div class="toc">
+            <p class="kicker">Inside</p>
+            <a href="#resume"><b>The Résumé</b><span>Finance and experience</span></a>
+            <a href="#ventures"><b>The Ventures</b><span>What I'm building</span></a>
+            <a href="#research"><b>The Research</b><span>Thesis, case study, writing</span></a>
+            <a href="#lens"><b>The Lens</b><span>Photography and leadership</span></a>
+          </div>
+          <div class="btns" id="heroBtns"></div>
+        </div>
       </div>
-      <figure class="portrait"><img id="photo" alt=""></figure>
     </div>
-    <div class="wrap facts" id="facts"></div>
   </section>
 
-  <section id="experience">
+  <!-- Intro feature -->
+  <section class="feature">
+    <div class="wrap feature-grid">
+      <p class="standfirst" id="headline"></p>
+      <p class="body intro" id="intro"></p>
+    </div>
+  </section>
+
+  <section id="resume">
     <div class="wrap">
-      <h2>Experience</h2>
+      <header class="opener"><p class="kicker">The Résumé</p><h2>Experience</h2></header>
       <ol class="rows" id="expList"></ol>
     </div>
   </section>
 
-  <section id="ventures" class="tint">
+  <section id="ventures" class="ink">
     <div class="wrap">
-      <h2>Ventures</h2>
-      <div class="cards" id="ventureList"></div>
+      <header class="opener"><p class="kicker">The Ventures</p><h2>What I'm building</h2></header>
+      <div class="ventures" id="ventureList"></div>
       <p class="note" id="ventureNote"></p>
+    </div>
+  </section>
+
+  <section class="quote-band">
+    <div class="wrap">
+      <blockquote><p id="pullQuote"></p><cite id="pullQuoteSource"></cite></blockquote>
     </div>
   </section>
 
   <section id="research">
     <div class="wrap">
-      <h2>Research and writing</h2>
+      <header class="opener"><p class="kicker">The Research</p><h2>Research and writing</h2></header>
       <div class="rows" id="researchList"></div>
     </div>
   </section>
 
-  <section id="creative" class="tint">
-    <div class="wrap creative-grid">
-      <div>
-        <h2>Photography and leadership</h2>
-        <h3 id="creativeTitle"></h3>
-        <p id="creativeText"></p>
-        <ul class="ticks" id="creativeList"></ul>
-        <a class="btn" id="creativeLink" target="_blank" rel="noopener"></a>
-        <div class="lead" id="leadList"></div>
+  <section id="lens">
+    <div class="wrap">
+      <header class="opener"><p class="kicker">The Lens</p><h2 id="creativeTitle"></h2></header>
+      <div class="lens-grid">
+        <div class="collage" id="creativeImgs"></div>
+        <div class="lens-text">
+          <p class="body" id="creativeText"></p>
+          <ul class="ticks" id="creativeList"></ul>
+          <a class="btn" id="creativeLink" target="_blank" rel="noopener"></a>
+          <div class="lead" id="leadList"></div>
+        </div>
       </div>
-      <div class="strip" id="creativeImgs"></div>
     </div>
   </section>
 </main>
 
 <footer id="contact">
   <div class="wrap">
-    <h2>Let's connect</h2>
+    <p class="kicker">Get in touch</p>
+    <h2>Let's talk.</h2>
     <a class="mail" id="mail"></a>
     <div class="links" id="links"></div>
-    <p class="small">© <span id="yr"></span> Nancy Henry-Naiho</p>
+    <p class="small">© <span id="yr"></span> <span id="footName"></span></p>
   </div>
 </footer>
 
