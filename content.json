@@ -133,7 +133,9 @@
       "tag": "Founder & Developer, 2024 to 2025",
       "text": "An entrepreneurial project: a social freelancing platform for students. Launched an MVP through web development, branding and customer research, with 21 customers on the waitlist after a public pitch.",
       "url": "",
-      "past": true
+      "past": true,
+      "image": "images/crelet.jpg",
+      "imageAlt": "The Crelet website homepage"
     },
     {
       "name": "Vintage Village Shop",
@@ -224,8 +226,7 @@
     "Dean's List, 2023 to present",
     "People's Choice Award, entrepreneurship, 2024",
     "Class of 1904 Award for Excellence",
-    "PHISIM Scholarship",
-    "Bloomberg Finance Fundamentals Certification"
+    "Ken Canham Scholarship, SIM Philadelphia (Society for Information Management)"
   ],
   "skills": [
     "Financial and valuation modeling",
@@ -233,5 +234,15 @@
     "Python, SQL, R, Tableau",
     "Lightroom Classic, Photoshop",
     "Sony and Canon, portrait to live events"
-  ]
+  ],
+  "leadershipPhoto": {
+    "src": "images/panel-speaking.jpg",
+    "alt": "Nancy speaking on a panel",
+    "caption": "Speaking on a panel at Lehigh's scholarship dinner"
+  },
+  "notesPhoto": {
+    "src": "images/panel-seated.jpg",
+    "alt": "Nancy seated on stage at a panel",
+    "caption": "Lehigh scholarship dinner panel"
+  }
 }

@@ -53,6 +53,15 @@ fetch("content.json", { cache: "no-cache" }).then((r) => r.json()).then((S) => {
   $("creativeLink").textContent = "See the portfolio ↗";
   $("creativeImgs").innerHTML = C.images.map((i) => `<img src="${esc(i.src)}" alt="${esc(i.alt)}" loading="lazy">`).join("");
   $("leadList").innerHTML = (S.leadership || []).map((l) => `<article><h3>${esc(l.title)}</h3>${l.when ? `<div class="meta">${esc(l.when)}</div>` : ""}${l.text ? `<p>${esc(l.text)}</p>` : ""}</article>`).join("");
+  const photo = (id, p) => {
+    const f = $(id); if (!f) return;
+    if (!p || !p.src) { f.hidden = true; return; }
+    f.querySelector("img").src = p.src; f.querySelector("img").alt = p.alt || "";
+    f.querySelector("figcaption").textContent = p.caption || "";
+    f.closest("section").classList.add("with-photo");
+  };
+  photo("leadPhoto", S.leadershipPhoto);
+  photo("notesPhoto", S.notesPhoto);
   $("awards").innerHTML = (S.awards || []).map((a) => `<li>${esc(a)}</li>`).join("");
   $("skills").innerHTML = (S.skills || []).map((a) => `<li>${esc(a)}</li>`).join("");
   document.getElementById("notes").hidden = !(S.awards || []).length && !(S.skills || []).length;

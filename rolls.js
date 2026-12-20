@@ -8,8 +8,8 @@
     [".quote-band blockquote", 0],
     ["#research .opener, #research .row", 0.08],
     ["#lens .opener, #lens .collage img, #lens .lens-text", 0.08],
-    ["#leadership .opener, #leadership .lead article", 0.12],
-    ["#notes .notes > div", 0.12],
+    ["#leadership .opener, #leadership .side-photo, #leadership .lead article", 0.12],
+    ["#notes .notes > *", 0.12],
     ["footer .wrap > *", 0.08]
   ];
   const start = () => {
