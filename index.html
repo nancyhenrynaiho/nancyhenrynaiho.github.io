@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nancy Henry-Naiho</title>
-<meta name="claude:search" content="A personal website styled like a magazine issue for an economics student, founder and photographer. Visitors read her experience, ventures, research and photography, and find ways to get in touch. Colorful editorial layout on cream paper with a large serif masthead, a portrait cover, numbered sections in cobalt, tomato, blush and butter, and a pull quote.">
+<meta name="claude:search" content="A personal website styled like a magazine issue for an economics student, founder and photographer. Visitors read her experience, ventures, research and photography, and find ways to get in touch. Colorful editorial layout on cream paper with a large serif masthead, a portrait cover, numbered sections in cobalt, tomato, blush and butter, and a pull quote. Colored sections unroll like seamless paper photo backdrops as you scroll, and content slides in.">
 <meta name="description" content="Nancy Henry-Naiho: economics and business analytics student at Lehigh, founder, and photographer building fair economic infrastructure for creative communities.">
 <meta property="og:title" content="Nancy Henry-Naiho">
 <meta property="og:description" content="Finance, ventures, research and photography.">
@@ -12,7 +12,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=11">
+<link rel="stylesheet" href="styles.css?v=12">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 
@@ -61,7 +62,7 @@
     </div>
   </section>
 
-  <section id="ventures" class="cobalt">
+  <section id="ventures" class="cobalt roll">
     <div class="wrap">
       <header class="opener"><p class="kicker"><span class="no">No. 02</span> The Ventures</p><h2>What I'm building</h2></header>
       <div class="ventures" id="ventureList"></div>
@@ -71,7 +72,7 @@
     </div>
   </section>
 
-  <section class="quote-band tomato">
+  <section class="quote-band tomato roll">
     <div class="wrap">
       <blockquote><p id="pullQuote"></p><cite id="pullQuoteSource"></cite></blockquote>
     </div>
@@ -98,14 +99,14 @@
     </div>
   </section>
 
-  <section id="leadership" class="blush">
+  <section id="leadership" class="blush roll">
     <div class="wrap">
       <header class="opener"><p class="kicker"><span class="no">No. 05</span> Beyond the Classroom</p><h2>Leadership</h2></header>
       <div class="lead" id="leadList"></div>
     </div>
   </section>
 
-  <section id="notes" class="butter">
+  <section id="notes" class="butter roll">
     <div class="wrap notes">
       <div><p class="kicker">Honors</p><h2>Awards</h2><ul class="ticks" id="awards"></ul></div>
       <div><p class="kicker">Toolkit</p><h2>Skills</h2><ul class="ticks" id="skills"></ul></div>
@@ -113,7 +114,7 @@
   </section>
 </main>
 
-<footer id="contact">
+<footer id="contact" class="roll">
   <div class="wrap">
     <p class="kicker">Get in touch</p>
     <h2>Let's talk.</h2>
@@ -124,5 +125,6 @@
 </footer>
 
 <script src="app.js?v=8"></script>
+<script src="rolls.js?v=1"></script>
 </body>
 </html>
